@@ -6,14 +6,13 @@ import allure
 
 class CartPage:
     """
-    Класс для взаимодействия со страницей корзины интернет‑магазина.
+    Класс для взаимодействия со страницей корзины интернет‑магазина
     Предоставляет метод перехода для оформления заказа
     """
 
     def __init__(self, driver):
         """
         Конструктор класса CartPage.
-
         :param driver: WebDriver — объект драйвера Selenium.
         """
         self.driver = driver
@@ -21,9 +20,8 @@ class CartPage:
 
     @allure.step("Открытие страницы 'Читай-город'")
     def open(self):
-        """
-        Открывает страницу интернет-магазина.
-        """
+        """Открывает страницу интернет-магазина."""
+        
         self.driver.get("https://www.chitai-gorod.ru/")
 
     @allure.step("Поиск книги по названию {book_title}")
